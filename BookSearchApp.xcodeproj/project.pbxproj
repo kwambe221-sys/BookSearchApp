@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		ECA4DF7C2F860A2B00F7DF25 /* BookSearchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BookSearchApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECA4DF7C2F860A2B00F7DF25 /* BookSearchApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = BookSearchApp.app; path = "/Users/kwboate/Desktop/BookSearchApp/build/Debug-iphoneos/BookSearchApp.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -33,16 +33,7 @@
 			isa = PBXGroup;
 			children = (
 				ECA4DF7E2F860A2B00F7DF25 /* BookSearchApp */,
-				ECA4DF7D2F860A2B00F7DF25 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		ECA4DF7D2F860A2B00F7DF25 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				ECA4DF7C2F860A2B00F7DF25 /* BookSearchApp.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -95,7 +86,7 @@
 			mainGroup = ECA4DF732F860A2B00F7DF25;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = ECA4DF7D2F860A2B00F7DF25 /* Products */;
+			productRefGroup = ECA4DF732F860A2B00F7DF25;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
